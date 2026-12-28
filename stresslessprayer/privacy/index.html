@@ -23,7 +23,7 @@
 <p>Profilname, Einstellungen, Designs, Gebets- und Ramadan-Einträge, lokale Punkte und zwischengespeicherte Gebetszeiten liegen lokal auf dem Gerät. Anmeldedaten (Sitzung) werden verschlüsselt im sicheren Speicher des Betriebssystems abgelegt. Beim Löschen der App werden diese lokalen Daten entfernt.</p>
 
 <h2>4. Standort und Gebetszeiten</h2>
-<p>Nach deiner Freigabe nutzt die App deinen Standort, um Gebetszeiten und die Qibla-Richtung zu bestimmen. Die Qibla wird lokal auf dem Gerät berechnet. Für die Gebetszeiten werden die Koordinaten, das Datum und die gewählte Berechnungsmethode an den Dienst Aladhan (api.aladhan.com) übermittelt. Du kannst die Standortfreigabe jederzeit in den Einstellungen deines Geräts widerrufen. Rechtsgrundlage: Art. 6 Abs. 1 lit. a DSGVO (Einwilligung).</p>
+<p>Nach deiner Freigabe nutzt die App deinen Standort, um Gebetszeiten und die Qibla-Richtung zu bestimmen. Die Qibla wird lokal auf dem Gerät berechnet. Für die Gebetszeiten werden die auf ca. 1 km gerundeten Koordinaten (zwei Nachkommastellen), das Datum und die gewählte Berechnungsmethode ohne Konto- oder Gerätekennung an den Dienst Aladhan (api.aladhan.com) übermittelt. Dabei verarbeitet der Dienst technisch bedingt die IP-Adresse. Die Entfernung zur Kaaba wird ebenfalls lokal berechnet. Du kannst die Standortfreigabe jederzeit in den Einstellungen deines Geräts widerrufen. Rechtsgrundlage: Art. 6 Abs. 1 lit. a DSGVO (Einwilligung).</p>
 
 <h2>5. Benutzerkonto</h2>
 <p>Ein Konto ist freiwillig. Es wird für Pro-Funktionen, SLP-Punkte, das Empfehlungsprogramm und den KI-Imam benötigt. Dabei verarbeiten wir deine E-Mail-Adresse, ein verschlüsseltes Passwort (Hash), Sitzungsdaten und technische Anmeldedaten. Das Konto wird bei Supabase (Supabase Inc.) gespeichert; der Server steht in Frankfurt am Main (EU). Bestätigungscodes und E-Mails zur Passwortwiederherstellung versenden wir über Resend (Resend, Inc., USA). Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Vertrag).</p>
@@ -76,7 +76,7 @@
 <h2>Summary</h2>
 <p>The core features (prayer times, Qibla, duas, Ramadan calendar, prayer guide, themes, settings) work without an account and store data on your device. We do not sell data and use no advertising trackers.</p>
 <ul>
-<li><strong>Location:</strong> with your permission, used for prayer times and Qibla. Qibla is calculated on the device; coordinates, date and calculation method are sent to Aladhan for prayer times.</li>
+<li><strong>Location:</strong> with your permission, used for prayer times and Qibla. Qibla is calculated on the device; for prayer times, coordinates rounded to about 1 km, the date and the calculation method are sent to Aladhan without any account or device ID (the service technically sees the IP address). The distance to the Kaaba is also calculated on the device.</li>
 <li><strong>Account (optional):</strong> email address, password hash and session data, stored with Supabase in Frankfurt (EU). Verification and password-reset emails are sent via Resend (USA).</li>
 <li><strong>Prayer activity and SLP points:</strong> may reveal religious beliefs. Only synced to our server when you are signed in and enable SLP sync yourself (explicit consent, Art. 9(2)(a) GDPR). SLP points are not money.</li>
 <li><strong>Pro subscription:</strong> purchases are handled by Apple. RevenueCat (USA) processes a pseudonymous user ID and subscription status. We never receive payment details.</li>
